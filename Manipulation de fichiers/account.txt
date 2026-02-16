@@ -1,0 +1,5 @@
+1;Sileye Lamine;Guisse;Epargne;3167
+2;Moussa;Dembele;Courant;999
+3;Aissata;Racine;Courant;16999
+4;Aliou;Diop;Epargne;662
+5;Mountaga;Tall;Courant;100
